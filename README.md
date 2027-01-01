@@ -48,9 +48,9 @@ Guides for version 3.5.2 are available in twelve languages, in the [`guides/`](g
 | Spanish | [User_Guide_ES_v3.5.2.pdf](guides/User_Guide_ES_v3.5.2.pdf) |
 | Ukrainian | [User_Guide_UA_v3.5.2.pdf](guides/User_Guide_UA_v3.5.2.pdf) |
 
-## Terms of use
+## Terms of use and privacy
 
-See [`terms/TERMS_v3.5.2.pdf`](terms/TERMS_v3.5.2.pdf).
+Version of 1 January 2027: [online](https://pyender.github.io/link-title-maker-v3-1/terms.html) or as a PDF, [`terms/TERMS_v3.5.2.pdf`](terms/TERMS_v3.5.2.pdf).
 
 ## Licence
 
