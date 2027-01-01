@@ -1,12 +1,12 @@
 # Link Title Maker
 
-The first fully functional version was 3.1. After numerous refinements it grew into v3.5.2. The repository name and site address stay at 3.1 – kept that way partly in honour of the original, first site.
+The first fully functional version was 3.1. After numerous refinements it grew into v3.5.2, and v3.6 added the source list. The repository name and site address stay at 3.1 – kept that way partly in honour of the original, first site.
 
-Turn any web address into a clean, clickable word or emoji. Copy the result as HTML (for email and documents) or as Markdown.
+Turn any web address into a clean, clickable word or emoji, or turn many addresses into a source list with page titles and access dates. Copy the result as HTML (for email and documents), as plain text or as Markdown.
 
 **Use it here:** https://pyender.github.io/link-title-maker-v3-1/
 
-Free to use, runs entirely in your browser, needs no account, and is available in twelve languages. Current version: v3.5.2.
+Free to use, needs no account, and is available in twelve languages. Current version: v3.6.
 
 ## What it does
 
@@ -22,7 +22,16 @@ Link Title Maker converts long, unwieldy URLs into a short clickable title or em
    - **Link: Prefix + text/emoji** – the entire phrase is clickable.
 5. Click **Generate**, then **Copy for email/docs (HTML)** or **Copy Markdown**.
 
+## Source list
+
+1. Open the **Source list** tab and paste up to 50 web addresses, or any text that contains them.
+2. Click **Create the list**. The app reads the page titles and marks the addresses that do not work.
+3. Correct or add titles where needed; some websites refuse automatic reading.
+4. Choose numbering, website name, full address, access date and order, then copy the list for Word, as plain text or as Markdown.
+
 ## Notes
+
+- A single link is created entirely in your browser. To read page titles for a source list, the addresses are sent to a Philotica server; they are not stored.
 
 - Some chat apps (for example, WhatsApp) do not support custom HTML links. That is a platform limitation, not a fault of the tool.
 - Your language preference is stored in your browser's localStorage (`ltm_lang`) only.
